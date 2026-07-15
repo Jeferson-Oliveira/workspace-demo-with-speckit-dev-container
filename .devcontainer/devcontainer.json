@@ -1,0 +1,38 @@
+{
+  // Nome que aparece no VS Code / Codespaces
+  "name": "loja-app-devcontainer",
+
+  // Imagem base pronta da Microsoft, já com Node + npm + ferramentas comuns
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bullseye",
+
+  // Features = "plugins" que adicionam ferramentas extras à imagem base.
+  // Aqui adicionamos Python, porque o spec-kit (specify-cli) roda via uv/Python.
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    }
+  },
+
+  // Roda uma vez, logo depois do container ser criado
+  "postCreateCommand": "pip install --user uv --break-system-packages && echo 'export PATH=$PATH:$HOME/.local/bin' >> ~/.bashrc",
+
+  // Porta do servidor de desenvolvimento do Vite/React, exposta automaticamente
+  "forwardPorts": [5173],
+
+  // Configurações e extensões aplicadas automaticamente dentro do container
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "github.copilot"
+      ],
+      "settings": {
+        "editor.formatOnSave": true
+      }
+    }
+  },
+
+  // Usuário não-root já vem configurado na imagem
+  "remoteUser": "node"
+}

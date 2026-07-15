@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Água Mineral 500ml",
+    "price": 2.50,
+    "category": "bebidas",
+    "image": "https://images.unsplash.com/photo-1510626176961-4b4839b69f4a?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Suco Natural Laranja",
+    "price": 5.00,
+    "category": "bebidas",
+    "image": "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Refrigerante Cola 2L",
+    "price": 8.50,
+    "category": "bebidas",
+    "image": "https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Detergente Neutro 500ml",
+    "price": 3.20,
+    "category": "limpeza",
+    "image": "https://images.unsplash.com/photo-1598515217142-91d5f12a58fb?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Desinfetante Multiuso 1L",
+    "price": 4.80,
+    "category": "limpeza",
+    "image": "https://images.unsplash.com/photo-1581579182404-333dd8fdc49b?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Sabão em Pó 500g",
+    "price": 6.50,
+    "category": "limpeza",
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Arroz Integral 1kg",
+    "price": 7.99,
+    "category": "alimentos",
+    "image": "https://images.unsplash.com/photo-1572441710588-59db8b92c08e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Feijão Preto 1kg",
+    "price": 6.50,
+    "category": "alimentos",
+    "image": "https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Açúcar Branco 1kg",
+    "price": 5.20,
+    "category": "alimentos",
+    "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Óleo de Soja 900ml",
+    "price": 6.00,
+    "category": "alimentos",
+    "image": "https://images.unsplash.com/photo-1560807707-882de6b36d50?auto=format&fit=crop&w=400&q=80"
+  }
+]
